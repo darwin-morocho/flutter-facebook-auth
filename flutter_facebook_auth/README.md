@@ -21,7 +21,7 @@
 | Platform | Supported | SDK / Underlying Technology | Requirements |
 | :--- | :---: | :--- | :--- |
 | **Android** | ✅ | Native Facebook Android SDK | `minSdkVersion 21` (Android 5.0+) |
-| **iOS** | ✅ | Native Facebook iOS SDK (v18.x) | iOS 13.0+, Supports Limited & Classic Login |
+| **iOS** | ✅ | Native Facebook iOS SDK (v19.x) | iOS 15.0+, Supports Limited & Classic Login |
 | **Web** | ✅ | Facebook JavaScript SDK | HTTPS or `localhost` |
 | **macOS** | ✅ | Embedded Web OAuth (`WKWebView`) | macOS 10.15+, Keychain Sharing enabled |
 | **Windows** | ✅ | Microsoft Edge WebView2 | Windows 10/11 |
@@ -160,12 +160,12 @@ flutter pub add flutter_facebook_auth
 <summary><b>🍎 iOS Setup</b></summary>
 
 1. **Minimum Deployment Target**:
-   Requires **iOS 13.0** or higher.
+   Requires **iOS 15.0** or higher.
    In `ios/Podfile`:
    ```ruby
-   platform :ios, '13.0'
+   platform :ios, '15.0'
    ```
-   In Xcode: select **Runner > Deployment Info > Minimum Deployments** and set to `13.0`.
+   In Xcode: select **Runner > Deployment Info > Minimum Deployments** and set to `15.0`.
 
 2. **Configure `ios/Runner/Info.plist`**:
    Open `ios/Runner/Info.plist` as source code and add the following keys inside `<dict>`:
