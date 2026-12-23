@@ -108,7 +108,8 @@ class FacebookAuth: NSObject {
         guard let configuration = LoginConfiguration(
             permissions: permissions,
             tracking: isLimitedLogin ? .limited : tracking,
-            nonce: nonce ?? UUID().uuidString
+            nonce: nonce ?? UUID().uuidString,
+            appSwitch: .enabled
         )
         else {
             return
